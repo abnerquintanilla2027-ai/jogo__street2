@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tacos para Mujer | Jogo Street</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f3f3f3;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #ff39e5;
+      color: white;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    h1, h2 {
+      margin: 0;
+    }
+
+    main {
+      padding: 40px 20px;
+    }
+
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 60px 50px;
+      padding: 20px;
+    }
+
+    .producto {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+      padding: 25px;
+      margin: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .producto:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .producto img {
+      width: 100%;
+      height: auto;
+      max-height: 220px;
+      object-fit: cover;
+    }
+
+    .producto h3 {
+      margin: 15px 0 10px;
+      font-size: 1.2em;
+      color: #333;
+    }
+
+    .precio-comprar {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      margin-top: 15px;
+    }
+
+    .precio {
+      background-color: #fa67e6;
+      color: white;
+      padding: 8px 15px;
+      font-weight: bold;
+      border-radius: 5px;
+      min-width: 90px;
+      text-align: center;
+      font-size: 1.1em;
+    }
+
+    .btn-comprar {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #ff39e5;
+      color: white;
+      border: none;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 4px;
+      transition: background-color 0.3s;
+      cursor: pointer;
+      min-width: 90px;
+      text-align: center;
+    }
+
+    .btn-comprar:hover {
+      background-color: #ff39e5;
+    }
+
+    footer {
+      background-color: #e0e0e0;
+      color: #333;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .tacos-mujer-link {
+      margin: 50px auto 0;
+      background-color: #f8bbd0;
+      border-radius: 12px;
+      width: max-content;
+      padding: 15px 30px;
+      color: #880e4f;
+      font-weight: bold;
+      font-size: 1.3em;
+      text-align: center;
+      text-decoration: none;
+      display: block;
+      box-shadow: 0 4px 12px rgba(248, 187, 208, 0.6);
+      transition: background-color 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+
+    .tacos-mujer-link:hover {
+      background-color: #00c911;
+      box-shadow: 0 6px 18px rgba(99, 247, 86, 0.849);
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav a {
+        margin: 10px 0;
+      }
+
+      .precio-comprar {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div style="display: flex; align-items: center; flex-wrap: wrap;">
+      <img src="IMG/LOGO STREET.png" width="120" style="margin-right: 20px;" />
+    </div>
+    <h1>Jogo Street</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="camisas.hml">Camisetas</a>
+      <a href="botines.html">Botines</a>
+      <a href="#">Entrenamiento</a>
+      <a href="#">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2 style="text-align: center; color: #080808; font-family: Arial, Helvetica, sans-serif;">¡Solo en Jogo Street!</h2>
+    <br/>
+    <div class="productos">
+      <div class="producto">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.DsBp2ix5ha1e6mbaimyc1QHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+        <h3>Nike Phantom Luna II Elite</h3>
+        <div class="precio-comprar">
+          <p class="precio">$129.000</p>
+          <a href="#" class="btn-comprar">Comprar</a>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img src="https://www.kickngobd.com/wp-content/uploads/2023/11/1f3091bb.jpg">
+        <h3>Adidas X Crazyfast Women's</h3>
+        <div class="precio-comprar">
+          <p class="precio">$115.000</p>
+          <a href="#" class="btn-comprar">Comprar</a>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.pxONEyXWHe34sd41s_8fiwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+        <h3>Puma Ultra Ultimate Women</h3>
+        <div class="precio-comprar">
+          <p class="precio">$108.500</p>
+          <a href="#" class="btn-comprar">Comprar</a>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.qpE0gTVtkexwnP7-TzjVVwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3">
+        <h3>Mizuno Morelia Neo III β Women</h3>
+        <div class="precio-comprar">
+          <p class="precio">$122.700</p>
+          <a href="#" class="btn-comprar">Comprar</a>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img src="https://th.bing.com/th/id/R.b58768d904a71a9a2913645a112a0473?rik=p%2fbLQkXdPgNZxQ&pid=ImgRaw&r=0" />
+        <h3>Umbro Tocco Pro Women's</h3>
+        <div class="precio-comprar">
+          <p class="precio">$98.900</p>
+          <a href="#" class="btn-comprar">Comprar</a>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img src="https://images.prodirectsport.com/ProductImages/Main/265078_Main_Thumb_1277299.jpg" />
+        <h3>New Balance Furon V7 Women's</h3>
+        <div class="precio-comprar">
+          <p class="precio">$110.000</p>
+          <a href="#" class="btn-comprar">Comprar</a>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.hCejH7-gLPPZhh9nl9vfegHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" />
+        <h3>Nike Tiempo Legend 10 Women</h3>
+        <div class="precio-comprar">
+          <p class="precio">$105.000</p>
+          <a href="#" class="btn-comprar">Comprar</a>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.jyiVEaqEt-Gt3daq-D9BzgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" />
+        <h3>Adidas Predator Elite Women</h3>
+        <div class="precio-comprar">
+          <p class="precio">$140.000</p>
+          <a href="#" class="btn-comprar">Comprar</a>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.c3vo8_Cw2akJgMQbYDGjwgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" />
+        <h3>Nike Mercurial Vapor 15 Women</h3>
+        <div class="precio-comprar">
+          <p class="precio">$135.000</p>
+          <a href="#" class="btn-comprar">Comprar</a>
+        </div>
+      </div>
+    </div>
+
+    <a href="botines.html" class="tacos-mujer-link">Ver tacos para hombres</a>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Jogo Street - Ropa deportiva unisex | Síguenos en
+      <a href="https://www.instagram.com/jogo__street/" target="_blank" style="color: #298300; text-decoration: underline;">
+        Instagram @Jogo_Street
+      </a>
+    </p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Materiales para Entrenamiento</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #dfdfdf;
+    }
+
+    .titulo {
+      width: 100%;
+      height: 80px;
+      background-color: #2e7d32;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    .titulo h1 {
+      font-size: 28px;
+      font-weight: 600;
+    }
+
+    .padre {
+      width: 100%;
+      background-color: #1c1c1c;
+      color: white;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 20px;
+    }
+
+    .hijo {
+      position: relative;
+      margin: 10px 15px;
+    }
+
+    .dropbtn {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 12px 16px;
+      display: inline-block;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      border-radius: 4px;
+    }
+
+    .dropbtn:hover {
+      background-color: #2e7d32;
+    }
+
+    label.dropbtn::after {
+      content: " ▼";
+      font-size: 0.7em;
+      transition: transform 0.3s ease;
+      display: inline-block;
+    }
+
+    input[type="checkbox"]:checked + label.dropbtn::after {
+      transform: rotate(180deg);
+    }
+
+    .dropdown-content {
+      position: absolute;
+      background-color: #2c2c2c;
+      border-radius: 6px;
+      min-width: 220px;
+      box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.4);
+      z-index: 1;
+      top: 100%;
+      left: 0;
+
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: all 0.4s ease;
+    }
+
+    .dropdown-content a {
+      color: white;
+      padding: 10px 16px;
+      text-decoration: none;
+      display: block;
+      border-bottom: 1px solid #444;
+      transition: background-color 0.3s ease;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #43a047;
+    }
+
+    input[type="checkbox"] {
+      display: none;
+    }
+
+    input[type="checkbox"]:checked + label + .dropdown-content {
+      max-height: 600px;
+      opacity: 1;
+    }
+
+    @media (max-width: 768px) {
+      .padre {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+      }
+
+      .hijo {
+        width: 100%;
+      }
+
+      .dropdown-content {
+        width: 100%;
+        position: static;
+        box-shadow: none;
+        border-radius: 0;
+      }
+
+      .dropdown-content a {
+        border: none;
+        border-top: 1px solid #444;
+      }
+    }
+    .productos-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+      .producto { background: #fff; border-radius: 12px; text-align: center;
+       box-shadow: 0 4px 8px rgba(0,0,0,0.1); padding: 15px;
+       transition: transform 0.3s, box-shadow 0.3s; }
+    .producto:hover { transform: translateY(-5px); box-shadow: 0 8px 16px rgba(0,0,0,0.15); }
+    .producto img { width: 100%; border-radius: 8px; margin-bottom: 10px; }
+    .puma {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 130px;
+    }
+    .puma p { font-size: 0.95rem; margin-bottom: 10px; }
+    .pi { background: forestgreen; color: #fff; padding: 6px 12px;
+      border-radius: 10px; font-weight: bold; display: inline-block; margin-bottom: 10px; }
+    .boton-comprar { display: inline-block; padding: 8px 16px;
+      background: #006400; color: #fff; border: none; border-radius: 8px;
+      font-weight: bold; cursor: pointer; transition: background-color 0.3s; }
+    .boton-comprar:hover { background: #228b22; }
+    .boton-mujeres { display: block; margin: 30px auto; padding: 10px 20px;
+      background: #ff1493; color: #fff; font-weight: bold; text-align: center;
+      border-radius: 10px; text-decoration: none; width: fit-content; }
+    .boton-mujeres:hover { background: #ff69b4; }
+    footer { background: #ccc; color: #000; padding: 20px; text-align: center; font-size: 14px; }
+
+  </style>
+</head>
+<body>
+
+  <div class="titulo">
+    <h1>Entrenamiento Fútbol</h1>
+  </div>
+
+  <div class="padre">
+    <div class="hijo dropdown">
+      <input type="checkbox" id="menu-materiales">
+      <label for="menu-materiales" class="dropbtn">Materiales para Entrenamiento</label>
+      <div class="dropdown-content">
+           <a href="camisas.hml">Camisetas</a>
+        <a href="entrenamiento1.html">Inicio</a>
+        <a href="Petos.html">Petos</a>
+        <a href="Conos.html">Conos</a>
+        <a href="Vallas.html">Vallas</a>
+        <a href="Agilidad y Coordinación.html">Agilidad y coordinación</a>
+        <a href="Fuerza y resistencia.html">Fuerza y resistencia</a>
+        <a href="Barreras Jugadores.html">Barreras Jugadores</a>
+        <a href="Entrenamiento Fútbol.html">Entrenamiento Fútbol</a>
+        <a href="Prendas termicas.html">Prendas termicas</a>
+        <a href="Crómetros.html">Cronómetros</a>
+      </div>
+    </div>
+  </div>
+<div class="productos-container">
+    <div class="producto">
+      <img src="https://www.dondeporte.com/3519391-home_default/rebounder-manual-zastor-kevin.webp" alt="Peto Reversible">
+      <div class="puma">
+        <p>Rebounder Manual Zastor <br>Kevin</p>
+        <div class="pi">$7.25</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="https://www.dondeporte.com/3519116-home_default/rebounder-doble-zastor-erick.webp" alt="Peto Joma Entrenamiento">
+      <div class="puma">
+        <p>Rebounder Doble Zastor Erick</p>
+        <div class="pi">$6.85</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="https://www.dondeporte.com/3515330-home_default/malla-precision-tiro-zastor-futbol-11.webp" alt="Peto Joma Pack">
+      <div class="puma">
+        <p>Malla Precisión Tiro Zastor<br> Chut Fútbol 8</p>
+        <div class="pi">$12.50</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="https://www.dondeporte.com/3514940-home_default/juego-correos-velcro-fijacion-porteria-ringo.webp" alt="Peto Luanvi">
+      <div class="puma">
+        <p></p>
+        <div class="pi">$8.00</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="https://www.dondeporte.com/3513863-home_default/rebounder-zastor-kike.webp" alt="Camiseta Reversible Joma">
+      <div class="puma">
+        <p></p>
+        <div class="pi">$19.00</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="https://www.dondeporte.com/3512785-home_default/futbol-kick-trainer-zastor-solo.webp" alt="Petos calados">
+      <div class="puma">
+        <p></p>
+        <div class="pi">$19.00</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+
+     <div class="producto">
+      <img src="https://www.dondeporte.com/3512046-home_default/escuadra-precision-zastor-targo.webp" alt="Petos calados">
+      <div class="puma">
+        <p></p>
+        <div class="pi">$19.00</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+
+     <div class="producto">
+      <img src="https://www.dondeporte.com/3510762-home_default/arco-de-entrenamiento-pases-futbol-dribex-outdoor.webp" alt="Petos calados">
+      <div class="puma">
+        <p></p>
+        <div class="pi">$19.00</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+
+     <div class="producto">
+      <img src="https://www.dondeporte.com/3504807-home_default/arco-de-entrenamiento-pases-futbol.webp" alt="Petos calados">
+      <div class="puma">
+        <p></p>
+        <div class="pi">$19.00</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+
+   <div class="producto">
+      <img src="https://www.dondeporte.com/3504822-home_default/cinturon-evasion-zastor-sar-10.webp" alt="Petos calados">
+      <div class="puma">
+        <p></p>
+        <div class="pi">$19.00</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+
+   
+  </div>
+
+</body>
+</html>

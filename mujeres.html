@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jogo Street Store - Mujeres</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #f3f3f3; color: #333; }
+    header { background: #ff1493; color: #fff; padding: 20px;
+             display: flex; justify-content: center; align-items: center; flex-wrap: wrap; }
+    header h1 { font-size: 1.8rem; }
+    nav { display: flex; flex-wrap: wrap; }
+    nav a { color: #fff; text-decoration: none; margin: 0 10px; font-weight: bold; transition: color 0.3s; }
+    nav a:hover { color: #ff69b4; }
+    .descripcion-general { text-align: center; background: #000; color: #fff; padding: 20px; font-size: 18px; }
+    .productos-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+       gap: 20px; padding: 40px 20px; max-width: 1200px; margin: 0 auto; }
+    .producto { background: #fff; border-radius: 12px; text-align: center;
+       box-shadow: 0 4px 8px rgba(0,0,0,0.1); padding: 15px;
+       transition: transform 0.3s, box-shadow 0.3s; }
+    .producto:hover { transform: translateY(-5px); box-shadow: 0 8px 16px rgba(0,0,0,0.15); }
+    .producto img { width: 100%; border-radius: 8px; margin-bottom: 10px; }
+    .puma p { font-size: 0.95rem; margin-bottom: 10px; }
+    .pi { background: #ff1493; color: #fff; padding: 6px 12px;
+      border-radius: 10px; font-weight: bold; display: inline-block; margin-bottom: 10px; }
+    .boton-comprar { display: inline-block; padding: 8px 16px;
+      background: #ff1493; color: #fff; border: none; border-radius: 8px;
+      font-weight: bold; cursor: pointer; transition: background-color 0.3s; }
+    .boton-comprar:hover { background: #ff69b4; }
+    .boton-regresar { display: block; margin: 30px auto; padding: 10px 20px;
+      background: #006400; color: #fff; font-weight: bold; text-align: center;
+      border-radius: 10px; text-decoration: none; width: fit-content; }
+    .boton-regresar:hover { background: #228b22; }
+    footer { background: #ccc; color: #000; padding: 20px; text-align: center; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Jogo Street - Sección Mujeres</h1>
+  </header>
+
+  <div class="descripcion-general">
+    <p>Nuestras camisas para mujeres tienen la misma calidad y estilo, adaptadas para ti.</p>
+  </div>
+
+  <div class="productos-container">
+    <!-- Camsas Para Mujeres Fila 1-->
+    <div class="producto">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.lK2o1W4Kn_MNrZu3EEooewHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Camisa Mujer boca juneors" />
+      <div class="puma"><p>Camisa Mujer Boca Juneors<br>Tallas: S-L</p><div class="pi">$220</div><button class="boton-comprar">Comprar</button></div>
+    </div>
+    <div class="producto">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.ics4vRcHzvIBfyUdFMIa4QHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Camisa Mujer Real Madrid" />
+      <div class="puma"><p>Camisa Mujer Real Madrid<br>Tallas: S-L</p><div class="pi">$235</div><button class="boton-comprar">Comprar</button></div>
+    </div>
+    <div class="producto">
+      <img src="https://i.pinimg.com/originals/e4/70/eb/e470eb2105e13d92e34ef9fb82cb02ca.png" alt="Camisa Mujer Azul" />
+      <div class="puma"><p>Camisa Mujer Barcelona<br>Tallas: S-L</p><div class="pi">$250</div><button class="boton-comprar">Comprar</button></div>
+    </div>
+  </div>
+  <div class="productos-container">
+    <!-- Camisas para mujeres fila 2 -->
+    <div class="producto">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.2McYwy9HRUehraFuMg4iQQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Camisa Mujer boca juneors" />
+      <div class="puma"><p>Camisa Mujer Alemania<br>Tallas: S-L</p><div class="pi">$300</div><button class="boton-comprar">Comprar</button></div>
+    </div>
+    <div class="producto">
+      <img src="https://i.pinimg.com/originals/f4/66/51/f466510a9003263635c468b9ec48c4ba.jpg" alt="Camisa Mujer Real Madrid" />
+      <div class="puma"><p>Camisa Mujer Francia <br>Tallas: S-L</p><div class="pi">$280</div><button class="boton-comprar">Comprar</button></div>
+    </div>
+    <div class="producto">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.Vc5vRZTZUuahx-yv31X0hAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Camisa Mujer Azul" />
+      <div class="puma"><p>Camisa Mujer Liverpol<br>Tallas: S-L</p><div class="pi">$290</div><button class="boton-comprar">Comprar</button></div>
+    </div>
+  </div>
+  <div class="productos-container">
+    <!-- Cmisas para mujeres fila 3 -->
+    <div class="producto">
+      <img src="https://www.foot.fr/27127-home_default/maillot-entrainement-femme-psg-noir-rose-2018-19.jpg" alt="Camisa Mujer boca juneors" />
+      <div class="puma"><p>Camisa Mujer psg<br>Tallas: S-L</p><div class="pi">$198</div><button class="boton-comprar">Comprar</button></div>
+    </div>
+    <div class="producto">
+      <img src="https://i.pinimg.com/736x/8a/3e/8a/8a3e8af25618f53c128713ccff70d5ff.jpg" alt="Camisa Mujer Real Madrid" />
+      <div class="puma"><p>Camisa Mujer Chelse<br>Tallas: S-L</p><div class="pi">$230</div><button class="boton-comprar">Comprar</button></div>
+    </div>
+    <div class="producto">
+      <img src="https://newsport.vtexassets.com/arquivos/ids/18736049-800-auto?v=638459628108000000&width=800&height=auto&aspect=true" alt="Camisa Mujer Azul" />
+      <div class="puma"><p>Camisa Mujer Argentina<br>Tallas: S-L</p><div class="pi">$240</div><button class="boton-comprar">Comprar</button></div>
+    </div>
+  </div>
+<div class="productos-container">
+    <!-- camisa de mujeres fila 4 -->
+    <div class="producto">
+      <img src="https://www.thesoccerstore.com/media/catalog/product/b/q/bq5087-311-phsfh001.jpg" alt="Camisa Mujer boca juneors" />
+      <div class="puma"><p>Camisa Mujer America<br>Tallas: S-L</p><div class="pi">$340</div><button class="boton-comprar">Comprar</button></div>
+    </div>
+    <div class="producto">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.Zq8ZBEy4nRaHSPAYDII3zwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Camisa Mujer Real Madrid" />
+      <div class="puma"><p>Camisa Mujer Atletico de  Madrid<br>Tallas: S-L</p><div class="pi">$239</div><button class="boton-comprar">Comprar</button></div>
+    </div>
+    <div class="producto">
+      <img src="https://i.pinimg.com/originals/5b/6b/18/5b6b18446a16b8c08e98ec8e3331c095.jpg" alt="Camisa Mujer Azul" />
+      <div class="puma"><p>Camisa Mujer Manchester United<br>Tallas: S-L</p><div class="pi">$244</div><button class="boton-comprar">Comprar</button></div>
+    </div>
+  </div>
+
+
+  <a href="camisas.hml" class="boton-regresar">Volver a Hombres</a>
+    
+
+   <footer>
+    <p>&copy; 2025 Jogo Street - Ropa deportiva unisex | Síguenos en 
+      <a href="https://www.instagram.com/jogo__street/" target="_blank" style="color: #000; text-decoration: underline;">
+        Instagram @Jogo_Street
+      </a>
+    </p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Jogo Street Store</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f3f3f3;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #006400;
+      color: white;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    /* Sección del banner con la imagen de fondo */
+    .banner {
+      background-image: url(https://http2.mlstatic.com/camiseta-inglaterra-2016-D_NQ_NP_904321-MCO20773500077_062016-F.jpg); /* ✅ Asegúrate de que esta ruta y el nombre del archivo sean correctos */
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center center;
+      height: 150vh; /* Altura del banner igual al alto de la pantalla */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgb(0, 0, 0);
+      text-align: center;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    }
+
+    .banner h2 {
+      font-size: 3em;
+      margin: 0;
+      padding:  20px;
+    }
+
+    footer {
+      background-color: green;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .banner h2 {
+        font-size: 2em;
+       
+      }
+
+      nav {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav a {
+        margin: 10px 0;
+      }
+    }
+    #padre {
+  background-color: gray;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+  text-align: left;
+  height: auto;
+  font-size: 30px;
+}
+
+.hijo img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.hijo img:hover {
+  transform: scale(1.05); /* Agranda la imagen un poco */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); /* Sombra suave */
+}
+#jogo {
+  background-color: gray;
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  text-align: center;
+  font-size: 20px;
+  color: rgb(255, 255, 255);
+  border-radius: 8px;
+}
+
+.favelas {
+  max-width: 400px;
+  height: auto;
+  border-radius: 8px;
+}
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Jogo Street</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="camisas.hml">Camisetas</a>
+      <a href="Botines.html">Botines</a>
+      <a href="entrenamiento1.html">Entrenamiento</a>
+      <a href="Contactanos.html">Contacto</a>
+    </nav>
+  </header>
+ 
+  <!-- Banner con imagen de fondo -->
+  <section class="banner">
+    <h2>Descubre la nueva colección</h2>
+  </section>
+  <br>
+<section>
+  <h2 style="text-align:center; font-size: 2em; margin-top: 30px;">Productos destacados</h2>
+  <div id="padre" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 20px;">
+    
+    <a href="index.html" class="hijo" style="text-decoration: none;">
+      <img src="https://caracoltv.brightspotcdn.com/dims4/default/9626a52/2147483647/strip/true/crop/1080x1350+0+0/resize/1000x1250!/quality/90/?url=http:%2F%2Fcaracol-brightspot.s3.amazonaws.com%2F46%2F50%2F76ee57ad4603b76482f93cbb9827%2Ffxox3-axkaavnue.jpg" alt="Producto 1" width="300px">
+    </a>
+    
+    <a href="index.html" class="hijo" style="text-decoration: none;">
+      <img src="https://i.pinimg.com/736x/2c/23/a8/2c23a8292a373e1fb03600c880adf46b.jpg" alt="Producto 2" width="280px">
+    </a>
+    
+    <a href="index.html" class="hijo" style="text-decoration: none;">
+      <img src="https://i.pinimg.com/736x/fc/85/ff/fc85ffec1d9d1191469c7c08758c8f75.jpg" alt="Producto 3" width="300px">
+    </a>
+    
+    <a href="index.html" class="hijo" style="text-decoration: none;">
+      <img src="https://i.pinimg.com/736x/02/24/0e/02240e13b7d18365b174e408de15225c.jpg" alt="Producto 4" width="245px">
+    </a>
+    
+  </div>
+</section>
+
+<br>
+<section>
+  <h2 style="text-align:center; font-size: 2em; margin-top: 30px;">Productos destacados</h2>
+  <div id="padre" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 20px;">
+    
+    <a href="Botines.html" class="hijo" style="text-decoration: none;">
+      <img src="https://www.soccerbible.com/media/162752/bellingham-2-min.jpg" alt="Producto 1" width="235px">
+    </a>
+    
+    <a href="Botines.html" class="hijo" style="text-decoration: none;">
+      <img src="https://futurevvorld.com/wp-content/uploads/2022/04/nike-mercurial-vapor-next-nature-flyprint-football-soccer-boot-cleat-recycled-materials-3d-printed-4.jpg" alt="Producto 2" width="320px">
+    </a>
+    
+    <a href="Botines.html" class="hijo" style="text-decoration: none;">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.dUQXAsBAHqAm9DA6GSkRvQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Producto 3" width="340px">
+    </a>
+    
+    <a href="Botines.html" class="hijo" style="text-decoration: none;">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7LRtw_Doat9RBr8B1LpiBPcAeyS7PSO9z-AZdnQZm4mmOoTC9LPCa-a6_NaF8GF2vrITRSR1JiyZJuirb6Qgk660gpUnZjmI16D1ncG0Xi_OQvOTCM-Bp7JZH1S5hmt5WAEA6Ih0lIqKBeNu1vQ5m2bB3j9lgBxX8QVLmDxBpxOeaQm0_qZfjNTWV6qQ/s1000/adidas-x-crazyfast-13.jpg" alt="Producto 4" width="340px">
+    </a>
+
+  </div>
+</section>
+<br>
+<section>
+  <h2 style="text-align:center; font-size: 2em; margin-top: 30px;">Productos destacados</h2>
+  <div id="padre" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 20px;">
+
+    <a href="entrenamiento1.html" class="hijo" style="text-decoration: none;">
+      <img src="https://img.joomcdn.net/b244c8b0ed75ef6df47aa49dcb4121f1e6167cfb_original.jpeg" alt="Producto 1" width="270px">
+    </a>
+
+    <a href="entrenamiento1.html" class="hijo" style="text-decoration: none;">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.qDkhn1LzFqkUxb5CCRBYUAAAAA?w=396&h=525&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Producto 2" width="282px">
+    </a>
+
+    <a href="entrenamiento1.html" class="hijo" style="text-decoration: none;">
+      <img src="https://images.mantosdofutebol.com.br/wp-content/uploads/2024/02/Bola-da-final-da-Champions-League-2023-2024-em-Londres-e-lancada-pela-Adidas-3-585x730.jpg" alt="Producto 3" width="300px">
+    </a>
+
+    <a href="entrenamiento1.html" class="hijo" style="text-decoration: none;">
+      <img src="https://m.media-amazon.com/images/I/71nrT+eZWdL._AC_SX569_.jpg" alt="Producto 4" width="285px">
+    </a>
+
+  </div>
+</section>
+
+<br>
+<div id="jogo">
+  <div class="favelas">
+    <img src="https://img.wattpad.com/story_parts/1374980508/images/177ce4985a248106795078757761.jpg" width="300px">
+  </div>
+
+  <div class="texto">
+    <h3 style="text-align: center;">¿Quiénes somos?</h3>
+    <div class="texto">
+  <p>Jogo Street es más que una tienda: somos una comunidad de amantes del fútbol. Nacimos con una pasión clara: llevar el espíritu del fútbol callejero y profesional a cada rincón. En nuestra tienda en línea encontrarás todo lo que necesitas para vivir el fútbol con estilo, actitud y calidad.</p>
+
+  <p>Desde camisetas exclusivas, botines de alto rendimiento, balones profesionales, hasta accesorios urbanos con esencia futbolera, en Jogo Street combinamos lo mejor del deporte rey con el estilo de vida streetwear.</p>
+
+  <p>Nos inspiran las canchas de barrio, los talentos emergentes y el juego auténtico que se vive en cada rincón del mundo. Nuestro objetivo es brindarte productos seleccionados, originales y accesibles, sin perder nunca el toque callejero que nos define.</p>
+
+  <p>Jogo Street — Vive el fútbol. Siente la calle.</p>
+</div>
+  </div>
+</div>
+<br>
+  <footer>
+    <p>&copy; 2025 Jogo Street - Ropa deportiva unisex | Síguenos en
+      <a href="https://www.instagram.com/jogo__street/" target="_blank" style="color: #ffffff; text-decoration: underline;">
+        Instagram @Jogo_Street
+      </a>
+    </p>
+  </footer>
+
+</body>
+</html

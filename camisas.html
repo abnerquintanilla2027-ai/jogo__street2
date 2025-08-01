@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jogo Street Store</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #f3f3f3; color: #333; }
+    header { background: #006400; color: #fff; padding: 20px;
+             display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+    header h1 { font-size: 1.8rem; }
+    nav { display: flex; flex-wrap: wrap; }
+    nav a { color: #fff; text-decoration: none; margin: 0 10px; font-weight: bold; transition: color 0.3s; }
+    nav a:hover { color: #b8ffb8; }
+    .descripcion-general { text-align: center; background: #000; color: #fff; padding: 20px; font-size: 18px; }
+
+    /* Para dejar alineado solo 3 cajitas en la pagina */
+    .productos-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .producto { background: #fff; border-radius: 12px; text-align: center;
+       box-shadow: 0 4px 8px rgba(0,0,0,0.1); padding: 15px;
+       transition: transform 0.3s, box-shadow 0.3s; }
+    .producto:hover { transform: translateY(-5px); box-shadow: 0 8px 16px rgba(0,0,0,0.15); }
+    .producto img { width: 100%; border-radius: 8px; margin-bottom: 10px; }
+    .puma {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 130px;
+    }
+    .puma p { font-size: 0.95rem; margin-bottom: 10px; }
+    .pi { background: forestgreen; color: #fff; padding: 6px 12px;
+      border-radius: 10px; font-weight: bold; display: inline-block; margin-bottom: 10px; }
+    .boton-comprar { display: inline-block; padding: 8px 16px;
+      background: #006400; color: #fff; border: none; border-radius: 8px;
+      font-weight: bold; cursor: pointer; transition: background-color 0.3s; }
+    .boton-comprar:hover { background: #228b22; }
+    .boton-mujeres { display: block; margin: 30px auto; padding: 10px 20px;
+      background: #ff1493; color: #fff; font-weight: bold; text-align: center;
+      border-radius: 10px; text-decoration: none; width: fit-content; }
+    .boton-mujeres:hover { background: #ff69b4; }
+    footer { background: #ccc; color: #000; padding: 20px; text-align: center; font-size: 14px; }
+    
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Jogo Street</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="camisas.html">Camisetas</a>
+      <a href="Botines.html">Botines</a>
+      <a href="entrenamiento1.html">Entrenamiento</a>
+      <a href="Contactanos.html">Contacto</a>
+    </nav>
+  </header>
+
+  <div class="descripcion-general">
+    <p>Nuestras camisas son de excelente calidad: 50% tejido sintético, 20% algodón y 30% colorantes orgánicos que ayudan a nuestro ecosistema.</p>
+  </div>
+
+  <a href="mujeres.html" class="boton-mujeres">Ver sección Mujeres</a>
+
+  <div class="productos-container">
+    <!-- Fila 1 -->
+    <div class="producto">
+      <img src="https://i.pinimg.com/736x/d6/01/51/d60151e393bfb3f6292c3a7e5e547345.jpg" alt="Real Madrid">
+      <div class="puma">
+        <p>Real Madrid<br>Tallas: M-XXXL</p>
+        <div class="pi">$250</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+    <div class="producto">
+      <img src="https://images.footballfanatics.com/FFImage/thumb.aspx?i=/productimages/_3171000/altimages/ff_3171560alt1_full.jpg&w=900" alt="Barcelona">
+      <div class="puma">
+        <p>Barcelona<br>Tallas: M-XXXL</p>
+        <div class="pi">$240</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+    <div class="producto">
+      <img src="https://i.pinimg.com/originals/ed/2b/22/ed2b222551c4c39c9723501a0a8c679b.jpg" alt="Manchester City">
+      <div class="puma">
+        <p>Manchester City<br>Tallas: M-XXXL</p>
+        <div class="pi">$240</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+    <div class="producto">
+      <img src="https://http2.mlstatic.com/camisa-nike-seleco-brasil-1-home-2018-neymar-jr-10-original-D_NQ_NP_931009-MLB28985976894_122018-F.jpg" alt="Brasil">
+      <div class="puma">
+        <p>Brasil Neymar Jr<br>Tallas: M-XXXL</p>
+        <div class="pi">$250</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+
+    <!-- Fila 2 -->
+    <div class="producto">
+      <img src="https://footsoccerpro.co/wp-content/uploads/2022/11/MAILLOT-ESPAGNE-DOMICILE-COUPE-DU-MONDE-2022-PEDRI-1-768x768.jpeg" alt="España">
+      <div class="puma">
+        <p>España Pedri<br>Tallas: M-XXXL</p>
+        <div class="pi">$240</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+    <div class="producto">
+      <img src="https://img.shopstyle-cdn.com/sim/fc/79/fc79662988c371aed99df2df75941250_best/mens-nike-cristiano-ronaldo-red-portugal-national-team-2022-23-home-breathe-stadium-replica-player-jersey.jpg" alt="Portugal">
+      <div class="puma">
+        <p>Portugal Ronaldo<br>Tallas: M-XXXL</p>
+        <div class="pi">$240</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+    <div class="producto">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.6dtwDhJIaK-VovbmFcYoUQHaHa?r=0&w=500&h=500&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Argentina">
+      <div class="puma">
+        <p>Argentina Messi<br>Tallas: M-XXXL</p>
+        <div class="pi">$255</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+    <div class="producto">
+      <img src="https://www.oka-fb.com/img/national/germany/18/away5-10.jpg" alt="Alemania">
+      <div class="puma">
+        <p>Alemania Ozil<br>Tallas: M-XXXL</p>
+        <div class="pi">$230</div>
+        <button class="boton-comprar">Comprar</button>
+      </div>
+    </div>
+
+    <!-- Fila 3 -->
+    <div class="producto">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.ueihf6ZPna7UA5Jz-aiOtgHaHa?r=0&w=500&h=500&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Italia">
+      <div class="puma">
+        <p>Italia Maldini<br>Tallas: M-XXXL</p>
+        <div class="pi">$230</div>
+        <button class="boton-comprar">Comprar</button>
